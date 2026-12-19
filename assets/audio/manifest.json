@@ -1,0 +1,452 @@
+{
+"gun_pistol": {
+"dur": 1.4,
+"loop": false,
+"stereo": false
+},
+"gun_rifle": {
+"dur": 2.3,
+"loop": false,
+"stereo": false
+},
+"gun_smg": {
+"dur": 0.9,
+"loop": false,
+"stereo": false
+},
+"gun_distant_1": {
+"dur": 2.8,
+"loop": false,
+"stereo": false
+},
+"gun_distant_2": {
+"dur": 2.6,
+"loop": false,
+"stereo": false
+},
+"gun_dry": {
+"dur": 0.2,
+"loop": false,
+"stereo": false
+},
+"reload_pistol": {
+"dur": 1.8,
+"loop": false,
+"stereo": false
+},
+"reload_rifle": {
+"dur": 2.65,
+"loop": false,
+"stereo": false
+},
+"melee_swing": {
+"dur": 0.35,
+"loop": false,
+"stereo": false
+},
+"melee_hit": {
+"dur": 0.25,
+"loop": false,
+"stereo": false
+},
+"hit_flesh_1": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"hit_flesh_2": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"hit_flesh_3": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"hit_concrete_1": {
+"dur": 0.4,
+"loop": false,
+"stereo": false
+},
+"hit_metal_1": {
+"dur": 0.9,
+"loop": false,
+"stereo": false
+},
+"hit_concrete_2": {
+"dur": 0.4,
+"loop": false,
+"stereo": false
+},
+"hit_metal_2": {
+"dur": 0.9,
+"loop": false,
+"stereo": false
+},
+"bullet_whiz_1": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"bullet_whiz_2": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"glass_break_1": {
+"dur": 1.7,
+"loop": false,
+"stereo": false
+},
+"step_concrete_1": {
+"dur": 0.2,
+"loop": false,
+"stereo": false
+},
+"step_concrete_2": {
+"dur": 0.2,
+"loop": false,
+"stereo": false
+},
+"step_concrete_3": {
+"dur": 0.2,
+"loop": false,
+"stereo": false
+},
+"step_concrete_4": {
+"dur": 0.2,
+"loop": false,
+"stereo": false
+},
+"step_dirt_1": {
+"dur": 0.25,
+"loop": false,
+"stereo": false
+},
+"step_metal_1": {
+"dur": 0.5,
+"loop": false,
+"stereo": false
+},
+"step_water_1": {
+"dur": 0.4,
+"loop": false,
+"stereo": false
+},
+"step_dirt_2": {
+"dur": 0.25,
+"loop": false,
+"stereo": false
+},
+"step_metal_2": {
+"dur": 0.5,
+"loop": false,
+"stereo": false
+},
+"step_water_2": {
+"dur": 0.4,
+"loop": false,
+"stereo": false
+},
+"step_dirt_3": {
+"dur": 0.25,
+"loop": false,
+"stereo": false
+},
+"step_metal_3": {
+"dur": 0.5,
+"loop": false,
+"stereo": false
+},
+"step_water_3": {
+"dur": 0.4,
+"loop": false,
+"stereo": false
+},
+"jump_land": {
+"dur": 0.4,
+"loop": false,
+"stereo": false
+},
+"zombie_idle_1": {
+"dur": 2.74,
+"loop": false,
+"stereo": false
+},
+"zombie_idle_2": {
+"dur": 2.32,
+"loop": false,
+"stereo": false
+},
+"zombie_idle_3": {
+"dur": 2.21,
+"loop": false,
+"stereo": false
+},
+"zombie_idle_4": {
+"dur": 2.79,
+"loop": false,
+"stereo": false
+},
+"zombie_alert_1": {
+"dur": 1.8,
+"loop": false,
+"stereo": false
+},
+"zombie_alert_2": {
+"dur": 1.8,
+"loop": false,
+"stereo": false
+},
+"zombie_attack_1": {
+"dur": 0.7,
+"loop": false,
+"stereo": false
+},
+"zombie_attack_2": {
+"dur": 0.7,
+"loop": false,
+"stereo": false
+},
+"zombie_attack_3": {
+"dur": 0.7,
+"loop": false,
+"stereo": false
+},
+"zombie_hurt_1": {
+"dur": 0.5,
+"loop": false,
+"stereo": false
+},
+"zombie_die_1": {
+"dur": 1.8,
+"loop": false,
+"stereo": false
+},
+"zombie_hurt_2": {
+"dur": 0.5,
+"loop": false,
+"stereo": false
+},
+"zombie_die_2": {
+"dur": 1.8,
+"loop": false,
+"stereo": false
+},
+"zombie_run_1": {
+"dur": 2.0,
+"loop": true,
+"stereo": false
+},
+"player_hurt_1": {
+"dur": 0.45,
+"loop": false,
+"stereo": false
+},
+"player_hurt_2": {
+"dur": 0.45,
+"loop": false,
+"stereo": false
+},
+"player_hurt_3": {
+"dur": 0.45,
+"loop": false,
+"stereo": false
+},
+"player_die": {
+"dur": 2.0,
+"loop": false,
+"stereo": false
+},
+"cough": {
+"dur": 0.8,
+"loop": false,
+"stereo": false
+},
+"breath_heavy": {
+"dur": 3.0,
+"loop": true,
+"stereo": false
+},
+"heartbeat": {
+"dur": 1.6,
+"loop": true,
+"stereo": false
+},
+"pickup_item": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"pickup_ammo": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"pickup_weapon": {
+"dur": 0.4,
+"loop": false,
+"stereo": false
+},
+"eat": {
+"dur": 1.0,
+"loop": false,
+"stereo": false
+},
+"drink": {
+"dur": 1.0,
+"loop": false,
+"stereo": false
+},
+"bandage": {
+"dur": 1.2,
+"loop": false,
+"stereo": false
+},
+"pills": {
+"dur": 0.6,
+"loop": false,
+"stereo": false
+},
+"syringe": {
+"dur": 0.9,
+"loop": false,
+"stereo": false
+},
+"ui_click": {
+"dur": 0.08,
+"loop": false,
+"stereo": false
+},
+"ui_open": {
+"dur": 0.2,
+"loop": false,
+"stereo": false
+},
+"ui_confirm": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"ui_error": {
+"dur": 0.3,
+"loop": false,
+"stereo": false
+},
+"radio_beep": {
+"dur": 0.4,
+"loop": false,
+"stereo": false
+},
+"tick": {
+"dur": 0.1,
+"loop": false,
+"stereo": false
+},
+"flare_ignite": {
+"dur": 2.0,
+"loop": false,
+"stereo": false
+},
+"flare_loop": {
+"dur": 3.0,
+"loop": true,
+"stereo": false
+},
+"heli_loop": {
+"dur": 6.0,
+"loop": true,
+"stereo": false
+},
+"heli_flyby": {
+"dur": 6.0,
+"loop": false,
+"stereo": false
+},
+"extract_success": {
+"dur": 5.4,
+"loop": false,
+"stereo": false
+},
+"death_stinger": {
+"dur": 5.8,
+"loop": false,
+"stereo": false
+},
+"amb_city_wind": {
+"dur": 24.0,
+"loop": true,
+"stereo": true
+},
+"amb_rain": {
+"dur": 24.0,
+"loop": true,
+"stereo": true
+},
+"amb_interior": {
+"dur": 24.0,
+"loop": true,
+"stereo": true
+},
+"amb_siren": {
+"dur": 20.0,
+"loop": true,
+"stereo": false
+},
+"car_alarm": {
+"dur": 8.0,
+"loop": true,
+"stereo": false
+},
+"dog_bark_1": {
+"dur": 2.3,
+"loop": false,
+"stereo": false
+},
+"dog_bark_2": {
+"dur": 2.3,
+"loop": false,
+"stereo": false
+},
+"dog_bark_3": {
+"dur": 2.3,
+"loop": false,
+"stereo": false
+},
+"thunder_1": {
+"dur": 6.4,
+"loop": false,
+"stereo": false
+},
+"thunder_2": {
+"dur": 7.6,
+"loop": false,
+"stereo": false
+},
+"thunder_3": {
+"dur": 8.8,
+"loop": false,
+"stereo": false
+},
+"metal_creak_1": {
+"dur": 1.5,
+"loop": false,
+"stereo": false
+},
+"metal_creak_2": {
+"dur": 1.5,
+"loop": false,
+"stereo": false
+},
+"mus_menu": {
+"dur": 60.0,
+"loop": true,
+"stereo": true
+},
+"mus_tension": {
+"dur": 45.0,
+"loop": true,
+"stereo": true
+}
+}

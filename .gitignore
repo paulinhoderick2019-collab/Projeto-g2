@@ -1,0 +1,7 @@
+.godot/
+export/*.apk
+export/*.idsig
+*.keystore
+*.jks
+.import/
+*.translation

@@ -1,0 +1,7 @@
+SAMPA ZERO - APK em volumes de 29 MB (formato .7z multi-volume)
+
+1. Baixe TODOS os arquivos SampaZero.7z.001 ... .008 para a mesma pasta.
+2. Extraia o .001 com 7-Zip (PC) ou ZArchiver (Android). Sai o SampaZero.apk.
+3. Instale o APK (permita "fontes desconhecidas"). Android 7+ , aparelho arm64.
+
+SHA-256 do APK extraido (primeiros 16 caracteres): 96db0118f7d14a5b

@@ -15,7 +15,7 @@ Entre na cidade, saqueie, sobreviva aos infectados (e a outros jogadores, se o P
 ## Como rodar
 1. Abra o projeto no Godot **4.7.2** (`project.godot`). Na primeira abertura ele importa os assets (alguns minutos).
 2. Para Android: instale os export templates 4.7.2, configure SDK/JDK e seu keystore em *Projeto → Exportar → Android* (o `export_presets.cfg` vem sem credenciais).
-3. O APK pronto está nos *Releases* / pasta `apk/` (volumes `.7z` de 29 MB: junte todos e extraia o `.001` com 7-Zip ou ZArchiver).
+3. O APK pronto está nos *Releases* / pasta `apk/` (3 volumes `.7z`: baixe todos e extraia o `.001` com 7-Zip ou ZArchiver).
 
 ## Multiplayer
 - **MULTIPLAYER → CRIAR SALA** abre uma sala na porta 24567; os amigos usam **ENTRAR** com o IP do anfitrião.

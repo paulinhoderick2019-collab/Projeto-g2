@@ -1,0 +1,34 @@
+# Junta os 3 volumes de apk/ no SampaZero.apk inteiro (sem alterar nada) e anexa numa Release.
+# Roda sozinho quando este arquivo é enviado, e também manualmente (Actions -> Run workflow).
+name: SampaZero APK inteiro (Release)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/sampazero-release.yml"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Juntar os volumes e conferir o hash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq p7zip-full
+          mkdir -p /tmp/out
+          7z x apk/SampaZero.7z.001 -o/tmp/out
+          ls -la /tmp/out
+          echo "96db0118f7d14a5b71ee065503101a6d1ac20377e158e81ab4e9a98fa0879b7e  /tmp/out/SampaZero.apk" | sha256sum -c -
+      - name: Criar (ou atualizar) a Release com o APK inteiro
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view sampazero-v0.1.0 >/dev/null 2>&1; then
+            gh release upload sampazero-v0.1.0 /tmp/out/SampaZero.apk --clobber
+          else
+            gh release create sampazero-v0.1.0 /tmp/out/SampaZero.apk \
+              --title "SAMPA ZERO v0.1.0 (APK de teste)" \
+              --notes "APK de teste do SAMPA ZERO (Android 7+, arm64). Instale permitindo fontes desconhecidas. SHA-256: 96db0118f7d14a5b71ee065503101a6d1ac20377e158e81ab4e9a98fa0879b7e"
+          fi
